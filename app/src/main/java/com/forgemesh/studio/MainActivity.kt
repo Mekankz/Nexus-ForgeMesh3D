@@ -345,7 +345,7 @@ private fun CodePanel(state: StudioUiState, vm: StudioViewModel) {
     OutlinedTextField(
         value = state.scriptText,
         onValueChange = { vm.updateScriptText(it) },
-        modifier = Modifier.fillMaxWidth().weight(1f),
+        modifier = Modifier.fillMaxWidth().height(168.dp),
         textStyle = androidx.compose.ui.text.TextStyle(
             fontFamily = FontFamily.Monospace,
             fontSize = 11.sp,
