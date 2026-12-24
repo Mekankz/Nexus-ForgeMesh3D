@@ -1,0 +1,2 @@
+-keep class com.forgemesh.studio.model.** { *; }
+-keep class com.forgemesh.studio.core.** { *; }
